@@ -1,0 +1,9 @@
+# Build products and user-specific Xcode/macOS files
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+*.ipa
+*.dSYM
+*.dSYM.zip

@@ -71,6 +71,7 @@ struct GetHelpView: View {
 struct PrivacyView: View {
     var body: some View {
         List {
+            Link("Privacy Policy", destination: URL(string: "https://georgefushi-creator.github.io/never2x/privacy.html")!)
             Label("Your habit, check-ins, and reflections are saved only on this iPhone.", systemImage: "iphone")
             Label("Not synced to iCloud and left out of device backups.", systemImage: "icloud.slash")
             Label("No account, no sign-in, no ads, no analytics, no tracking. The app makes no network requests.", systemImage: "wifi.slash")

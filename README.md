@@ -34,6 +34,9 @@ Regenerate the app icon with `xcrun swift tools/make_icon.swift`.
 
 Screenshots of the app are in [`docs/`](docs/).
 
+- Privacy Policy: https://georgefushi-creator.github.io/never2x/privacy.html
+- Support: https://georgefushi-creator.github.io/never2x/support.html
+
 ## License
 
 Copyright © 2026 George Fushi. All rights reserved.
